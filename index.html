@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NATIONAL TV - Siaraku, Masa Depanmu</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">📺</span>
+                <span class="logo-text">NATIONAL TV</span>
+            </div>
+            <nav class="nav">
+                <a href="#home" class="nav-link">Beranda</a>
+                <a href="#programs" class="nav-link">Program</a>
+                <a href="#schedule" class="nav-link">Jadwal</a>
+                <a href="#news" class="nav-link">Berita</a>
+                <a href="#umkm" class="nav-link">UMKM</a>
+                <a href="#marketing" class="nav-link">Marketing</a>
+                <a href="#contact" class="nav-link">Kontak</a>
+            </nav>
+            <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">SIARAKU, MASA DEPANMU</h1>
+            <p class="hero-subtitle">Platform marketing televisi nasional untuk menghubungkan brand Anda dengan jutaan penonton</p>
+            <div class="hero-buttons">
+                <a href="#marketing" class="btn btn-primary">Pasang Iklan</a>
+                <a href="#programs" class="btn btn-secondary">Lihat Program</a>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat-item">
+                <span class="stat-number">50+</span>
+                <span class="stat-label">Program TV</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">10JT+</span>
+                <span class="stat-label">Penonton/Hari</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">95%</span>
+                <span class="stat-label">Jangkauan Nasional</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="programs">
+        <div class="container">
+            <h2 class="section-title">Program Unggulan</h2>
+            <p class="section-subtitle">Berbagai program menarik untuk semua kalangan</p>
+            <div class="programs-grid">
+                <div class="program-card">
+                    <div class="program-image news"></div>
+                    <div class="program-content">
+                        <span class="program-category">Berita</span>
+                        <h3 class="program-title">Berita Nasional</h3>
+                        <p class="program-time">Setiap hari 06:00, 12:00, 18:00, 21:00</p>
+                    </div>
+                </div>
+                <div class="program-card">
+                    <div class="program-image entertainment"></div>
+                    <div class="program-content">
+                        <span class="program-category">Hiburan</span>
+                        <h3 class="program-title">Super Show</h3>
+                        <p class="program-time">Sabtu-Minggu 19:00</p>
+                    </div>
+                </div>
+                <div class="program-card">
+                    <div class="program-image drama"></div>
+                    <div class="program-content">
+                        <span class="program-category">Drama</span>
+                        <h3 class="program-title">Sinetron Kita</h3>
+                        <p class="program-time">Senin-Sabtu 20:00</p>
+                    </div>
+                </div>
+                <div class="program-card">
+                    <div class="program-image sports"></div>
+                    <div class="program-content">
+                        <span class="program-category">Olahraga</span>
+                        <h3 class="program-title">Bola Nasional</h3>
+                        <p class="program-time">Rabu & Minggu 21:00</p>
+                    </div>
+                </div>
+                <div class="program-card">
+                    <div class="program-image reality"></div>
+                    <div class="program-content">
+                        <span class="program-category">Reality</span>
+                        <h3 class="program-title">Indonesian Idol</h3>
+                        <p class="program-time">Jumat 20:00</p>
+                    </div>
+                </div>
+                <div class="program-card">
+                    <div class="program-image documentary"></div>
+                    <div class="program-content">
+                        <span class="program-category">Dokumenter</span>
+                        <h3 class="program-title">Jelajah Indonesia</h3>
+                        <p class="program-time">Minggu 16:00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="schedule">
+        <div class="container">
+            <h2 class="section-title">Jadwal Program Mingguan</h2>
+            <p class="section-subtitle">Jangan lewatkan program favorit Anda</p>
+            <div class="schedule-tabs">
+                <button class="schedule-tab active" data-day="senin">Senin</button>
+                <button class="schedule-tab" data-day="selasa">Selasa</button>
+                <button class="schedule-tab" data-day="rabu">Rabu</button>
+                <button class="schedule-tab" data-day="kamis">Kamis</button>
+                <button class="schedule-tab" data-day="jumat">Jumat</button>
+                <button class="schedule-tab" data-day="sabtu">Sabtu</button>
+                <button class="schedule-tab" data-day="minggu">Minggu</button>
+            </div>
+            <div class="schedule-grid">
+                <div class="schedule-item">
+                    <span class="schedule-time">06:00</span>
+                    <div class="schedule-content">
+                        <h4>Berita Pagi</h4>
+                        <p>Update informasi terkini</p>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <span class="schedule-time">08:00</span>
+                    <div class="schedule-content">
+                        <h4>Selamat Pagi Indonesia</h4>
+                        <p>Program informatif keluarga</p>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <span class="schedule-time">12:00</span>
+                    <div class="schedule-content">
+                        <h4>Berita Siang</h4>
+                        <p>Informasi aktual siang hari</p>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <span class="schedule-time">14:00</span>
+                    <div class="schedule-content">
+                        <h4>Drama Siang</h4>
+                        <p>Serial drama pilihan</p>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <span class="schedule-time">18:00</span>
+                    <div class="schedule-content">
+                        <h4>Berita Sore</h4>
+                        <p>Update informasi sore hari</p>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <span class="schedule-time">20:00</span>
+                    <div class="schedule-content">
+                        <h4>Prime Time Drama</h4>
+                        <p>Serial drama primetime</p>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <span class="schedule-time">21:30</span>
+                    <div class="schedule-content">
+                        <h4>Berita Malam</h4>
+                        <p>Rangkuman berita hari ini</p>
+                    </div>
+                </div>
+                <div class="schedule-item">
+                    <span class="schedule-time">23:00</span>
+                    <div class="schedule-content">
+                        <h4>Talk Show Malam</h4>
+                        <p>Diskusi menarik berbagai topik</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section id="news" class="news-section">
+        <div class="container">
+            <h2 class="section-title">Berita & Update</h2>
+            <p class="section-subtitle">Informasi terbaru dari dunia entertainment</p>
+            <div class="news-grid">
+                <article class="news-card featured">
+                    <div class="news-image"></div>
+                    <div class="news-content">
+                        <span class="news-date">28 April 2026</span>
+                        <h3 class="news-title">Indonesian Idol Season 12: Pendaftaran Dibuka!</h3>
+                        <p class="news-excerpt">Segera daftarkan diri Anda untuk mengikuti kompetisi menyanyi terbesar di Indonesia...</p>
+                        <a href="#" class="news-link">Baca Selengkapnya →</a>
+                    </div>
+                </article>
+                <article class="news-card">
+                    <div class="news-content">
+                        <span class="news-date">27 April 2026</span>
+                        <h3 class="news-title">Sinetron "Cinta Sejati" Raih Rating Tertinggi</h3>
+                        <p class="news-excerpt">Serial drama terbaru kami berhasil menarik perhatian jutaan penonton...</p>
+                        <a href="#" class="news-link">Baca Selengkapnya →</a>
+                    </div>
+                </article>
+                <article class="news-card">
+                    <div class="news-content">
+                        <span class="news-date">26 April 2026</span>
+                        <h3 class="news-title">Super Show: Tamu Spesial dari K-Pop</h3>
+                        <p class="news-excerpt">Minggu depan, kami akan menghadirkan bintang K-Pop favorit Anda...</p>
+                        <a href="#" class="news-link">Baca Selengkapnya →</a>
+                    </div>
+                </article>
+                <article class="news-card">
+                    <div class="news-content">
+                        <span class="news-date">25 April 2026</span>
+                        <h3 class="news-title">Jadwal Lengkap Euro 2026 di National TV</h3>
+                        <p class="news-excerpt">Saksikan semua pertandinga Euro 2026 hanya di channel kami...</p>
+                        <a href="#" class="news-link">Baca Selengkapnya →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marketing Section -->
+    <section id="marketing" class="marketing">
+        <div class="container">
+            <h2 class="section-title">Solusi Marketing</h2>
+            <p class="section-subtitle">Hubungi audience terbesar di Indonesia</p>
+            <div class="marketing-grid">
+                <div class="marketing-card">
+                    <div class="marketing-icon">📺</div>
+                    <h3 class="marketing-title">TV Commercial</h3>
+                    <p class="marketing-desc">Spot iklan berbagai durasi (15s, 30s, 60s) di slot prime time dan off-peak dengan jangkauan nasional.</p>
+                </div>
+                <div class="marketing-card">
+                    <div class="marketing-icon">🎯</div>
+                    <h3 class="marketing-title">Program Sponsorship</h3>
+                    <p class="marketing-desc">Sponsor program-program populer dengan brand integration yang natural dan efektif.</p>
+                </div>
+                <div class="marketing-card">
+                    <div class="marketing-icon">📱</div>
+                    <h3 class="marketing-title">Digital Integration</h3>
+                    <p class="marketing-desc">Paket cross-platform dengan TV, website, dan social media untuk reach maksimal.</p>
+                </div>
+                <div class="marketing-card">
+                    <div class="marketing-icon">🎬</div>
+                    <h3 class="marketing-title">Product Placement</h3>
+                    <p class="marketing-desc">Integrasi produk secara natural dalam program drama dan entertainment.</p>
+                </div>
+                <div class="marketing-card">
+                    <div class="marketing-icon">📊</div>
+                    <h3 class="marketing-title">Event Sponsorship</h3>
+                    <p class="marketing-desc">Sponsor event special seperti awards show, konser, dan kompetisi.</p>
+                </div>
+                <div class="marketing-card">
+                    <div class="marketing-icon">🎁</div>
+                    <h3 class="marketing-title">Campaign Activation</h3>
+                    <p class="marketing-desc">End-to-end marketing campaign dengan activation tim profesional.</p>
+                </div>
+            </div>
+            <div class="marketing-cta">
+                <h3>Siap meningkatkan brand awareness?</h3>
+                <p>Hubungi tim marketing kami untuk konsultasi gratis</p>
+                <a href="#contact" class="btn btn-primary">Hubungi Kami</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- UMKM Promotion Section -->
+    <section id="umkm" class="umkm-section">
+        <div class="container">
+            <div class="umkm-hero">
+                <span class="umkm-badge">✨ Untuk UMKM Indonesia</span>
+                <h2 class="section-title">PROMOSIKAN PRODUK ANDA DI TELEVISI NASIONAL</h2>
+                <p class="section-subtitle">Tidak perlu paham teknologi! Kami bantu promosikan produk Anda ke jutaan penonton di seluruh Indonesia</p>
+            </div>
+            
+            <!-- Step by Step Guide -->
+            <div class="steps-guide">
+                <h3 class="steps-title">📋 3 Langkah Mudah Promosi di TV</h3>
+                <div class="steps-container">
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <div class="step-icon">📝</div>
+                        <h4>Isi Form Sederhana</h4>
+                        <p>isi nama produk dan nomor WhatsApp Anda</p>
+                        <span class="step-time">⏱️ 2 Menit</span>
+                    </div>
+                    <div class="step-arrow">→</div>
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <div class="step-icon">📞</div>
+                        <h4>Kami Hubungi Anda</h4>
+                        <p>Tim kami akan menelepon untuk menjelaskan pilihan iklan</p>
+                        <span class="step-time">⏱️ Dalam 24 Jam</span>
+                    </div>
+                    <div class="step-arrow">→</div>
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <div class="step-icon">📺</div>
+                        <h4>Iklan Tayang di TV</h4>
+                        <p>Produk Anda dilihat jutaan penonton</p>
+                        <span class="step-time">⏱️ Mulai Tayang</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Easy Registration Form -->
+            <div class="umkm-form-section">
+                <div class="umkm-form-container">
+                    <div class="umkm-form-info">
+                        <h3>📝 Daftar Promosi UMKM</h3>
+                        <p>Form mudah! Tidak perlu khawatir jika tidak paham teknologi.</p>
+                        <ul class="umkm-benefits">
+                            <li>✅ Gratis konsultasi marketing</li>
+                            <li>✅ Harga khusus UMKM (lebih murah)</li>
+                            <li>✅ Dibimbing sampai iklan tayang</li>
+                            <li>✅ Bisa bayar setelah iklan tayang</li>
+                        </ul>
+                        <div class="umkm-help-box">
+                            <p>💡 <strong>Butuh bantuan?</strong></p>
+                            <p>Hubungi kami di <strong>WhatsApp: +62 812-3456-7890</strong></p>
+                            <p>Kami bantu isi form-nya untuk Anda!</p>
+                        </div>
+                    </div>
+                    <form class="umkm-form" id="umkmForm">
+                        <div class="form-step" data-step="1">
+                            <h4>Langkah 1: Data Diri</h4>
+                            <div class="form-group">
+                                <label for="umkmName">👤 Nama Anda</label>
+                                <input type="text" id="umkmName" name="umkmName" placeholder="Contoh: Budi Santoso" required>
+                                <small class="form-hint">Tulis nama lengkap Anda</small>
+                            </div>
+                            <div class="form-group">
+                                <label for="umkmPhone">📱 Nomor WhatsApp</label>
+                                <input type="tel" id="umkmPhone" name="umkmPhone" placeholder="Contoh: 081234567890" required>
+                                <small class="form-hint">Kami akan menghubungi melalui WhatsApp</small>
+                            </div>
+                            <button type="button" class="btn btn-primary btn-next" data-target="2">Lanjut Langkah 2 →</button>
+                        </div>
+                        
+                        <div class="form-step" data-step="2" style="display:none;">
+                            <h4>Langkah 2: Data Bisnis</h4>
+                            <div class="form-group">
+                                <label for="umkmBusiness">🏪 Nama Bisnis/UMKM</label>
+                                <input type="text" id="umkmBusiness" name="umkmBusiness" placeholder="Contoh: Kerupuk Mantap" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="umkmCategory">📦 Jenis Produk</label>
+                                <select id="umkmCategory" name="umkmCategory" required>
+                                    <option value="">Pilih jenis produk...</option>
+                                    <option value="makanan">🍪 Makanan & Minuman</option>
+                                    <option value="fashion">👕 Fashion & Accessories</option>
+                                    <option value="kerajinan">🎨 Kerajinan & Handycraft</option>
+                                    <option value="jasa">💼 Jasa & Layanan</option>
+                                    <option value="pertanian">🌾 Produk Pertanian</option>
+                                    <option value="lainnya">📦 Lainnya</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="umkmCity">📍 Kota Bisnis</label>
+                                <input type="text" id="umkmCity" name="umkmCity" placeholder="Contoh: Surabaya" required>
+                            </div>
+                            <button type="button" class="btn btn-secondary btn-prev" data-target="1">← Kembali</button>
+                            <button type="button" class="btn btn-primary btn-next" data-target="3">Lanjut Langkah 3 →</button>
+                        </div>
+                        
+                        <div class="form-step" data-step="3" style="display:none;">
+                            <h4>Langkah 3: Preferensi Iklan</h4>
+                            <div class="form-group">
+                                <label for="umkmBudget">💰 Budget Iklan per Bulan</label>
+                                <select id="umkmBudget" name="umkmBudget" required>
+                                    <option value="">Pilih budget...</option>
+                                    <option value="1">💵 Rp 500rb - 1jt</option>
+                                    <option value="2">💵 Rp 1jt - 3jt</option>
+                                    <option value="3">💵 Rp 3jt - 5jt</option>
+                                    <option value="4">💵 Rp 5jt - 10jt</option>
+                                    <option value="5">💵 Rp 10jt+ (belum tahu)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="umkmGoal">🎯 Tujuan Iklan</label>
+                                <select id="umkmGoal" name="umkmGoal" required>
+                                    <option value="">Pilih tujuan...</option>
+                                    <option value="branding">🏷️ Kenalkan produk ke banyak orang</option>
+                                    <option value="sales">💰 Tingkatkan penjualan</option>
+                                    <option value="recognition">⭐ Buat orang tahu merek saya</option>
+                                    <option value="other">❓ Belum tahu, butuh konsultasi</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="umkmMessage">💬 Pesan Tambahan (Opsional)</label>
+                                <textarea id="umkmMessage" name="umkmMessage" rows="3" placeholder="Ceritakan sedikit tentang produk Anda..."></textarea>
+                            </div>
+                            <div class="form-agreement">
+                                <input type="checkbox" id="umkmAgree" required>
+                                <label for="umkmAgree">Saya setuju bahwa tim National TV boleh menghubungi saya melalui WhatsApp</label>
+                            </div>
+                            <button type="button" class="btn btn-secondary btn-prev" data-target="2">← Kembali</button>
+                            <button type="submit" class="btn btn-primary">📨 Kirim Pendaftaran</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Testimonials -->
+            <div class="umkm-testimonials">
+                <h3>💬 Cerita Success UMKM</h3>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-avatar">👨‍🍳</div>
+                        <p class="testimonial-text">"Setelah pasang iklan di National TV, orderan saya naik 3x lipat! Terima kasih tim yang sangat membantu."</p>
+                        <p class="testimonial-author">- Pak Budi, Kerupuk Sumber Rasa</p>
+                        <span class="testimonial-location">📍 Semarang</span>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-avatar">👩‍🎨</div>
+                        <p class="testimonial-text">"Tidak paham teknologi sama sekali, tapi tim National TV bantu saya dari awal sampai akhir. Sangat mudah!"</p>
+                        <p class="testimonial-author">- Ibu Siti, Batik Creative</p>
+                        <span class="testimonial-location">📍 Solo</span>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-avatar">👨‍🌾</div>
+                        <p class="testimonial-text">"Produk kopi kami sekarang dikenal nasional. Budget iklan yang terjangkau untuk UMKM seperti kami."</p>
+                        <p class="testimonial-author">- Pak Agus, Kopi Nusantara</p>
+                        <span class="testimonial-location">📍 Lampung</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Help Chatbot -->
+    <div class="chatbot-toggle" id="chatbotToggle">
+        <span class="chatbot-icon">💬</span>
+        <span class="chatbot-text">Butuh Bantuan?</span>
+    </div>
+    
+    <div class="chatbot-container" id="chatbotContainer">
+        <div class="chatbot-header">
+            <h4>🤝 Asisten Nasional TV</h4>
+            <button class="chatbot-close" id="chatbotClose">✕</button>
+        </div>
+        <div class="chatbot-messages" id="chatbotMessages">
+            <div class="chatbot-message bot">
+                <p>Halo! 👋</p>
+                <p>Saya asisten virtual yang siap membantu Anda.</p>
+                <p>Silakan pilih topik di bawah:</p>
+                <div class="chatbot-options">
+                    <button class="chatbot-option" data-question="cara-daftar">📝 Cara daftar iklan</button>
+                    <button class="chatbot-option" data-question="biaya">💰 Berapa biaya iklan</button>
+                    <button class="chatbot-option" data-question="umkm">🏪 Saya punya UMKM</button>
+                    <button class="chatbot-option" data-question="hubungi">📞 Hubungi manusia</button>
+                </div>
+            </div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatbotInput" placeholder="Tulis pertanyaan Anda...">
+            <button id="chatbotSend">Kirim</button>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Hubungi Kami</h2>
+            <p class="section-subtitle">Untuk pertanyaan marketing dan kerjasama</p>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <h4>Alamat</h4>
+                            <p>Jl. Television No. 1<br>Jakarta Pusat 10110</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <div>
+                            <h4>Telepon</h4>
+                            <p>(021) 1234-5678</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">✉️</span>
+                        <div>
+                            <h4>Email</h4>
+                            <p>marketing@nationaltv.co.id</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">💬</span>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p>+62 812-3456-7890</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="inquiryForm">
+                    <h3>Form Pertanyaan Marketing</h3>
+                    <div class="form-group">
+                        <label for="name">Nama Lengkap</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="company">Perusahaan</label>
+                        <input type="text" id="company" name="company" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Telepon</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="interest">Minat Marketing</label>
+                        <select id="interest" name="interest" required>
+                            <option value="">Pilih...</option>
+                            <option value="tv-commercial">TV Commercial</option>
+                            <option value="sponsorship">Program Sponsorship</option>
+                            <option value="digital">Digital Integration</option>
+                            <option value="placement">Product Placement</option>
+                            <option value="event">Event Sponsorship</option>
+                            <option value="campaign">Campaign Activation</option>
+                            <option value="other">Lainnya</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Pesan</label>
+                        <textarea id="message" name="message" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Kirim Pertanyaan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon">📺</span>
+                        <span class="logo-text">NATIONAL TV</span>
+                    </div>
+                    <p>Menjadi pilihan utama masyarakat Indonesia untuk informasi, hiburan, dan edukasi.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">f</a>
+                        <a href="#" aria-label="Twitter">t</a>
+                        <a href="#" aria-label="Instagram">i</a>
+                        <a href="#" aria-label="YouTube">y</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Program</h4>
+                    <a href="#programs">Berita</a>
+                    <a href="#programs">Drama</a>
+                    <a href="#programs">Hiburan</a>
+                    <a href="#programs">Olahraga</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Perusahaan</h4>
+                    <a href="#">Tentang Kami</a>
+                    <a href="#">Karir</a>
+                    <a href="#">Press Release</a>
+                    <a href="#">Investor Relations</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Marketing</h4>
+                    <a href="#marketing">Solusi Iklan</a>
+                    <a href="#marketing">Sponsorship</a>
+                    <a href="#contact">Hubungi Kami</a>
+                    <a href="#">Media Kit</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 National TV. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
